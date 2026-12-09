@@ -15,7 +15,26 @@
 - ✌️[Follow me on LinkedIn](https://www.linkedin.com/in/vijay-subramani-5b58371a3/)
 - 📸[Follow me on Instagram](https://www.instagram.com/vijay_funz/)
 
-![Vijay's GitHub stats](https://github-readme-stats.vercel.app/api?username=Vijay-CIS&count_private=true&show_icons=true&theme=dracula)  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Vijay-CIS&count_private=true&layout=compact&theme=dracula)
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Vijay-CIS&show_icons=true&theme=tokyonight&hide_border=true)
+
+## 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Vijay-CIS&layout=compact&theme=tokyonight&hide_border=true)
+
+## 🔥 GitHub Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Vijay-CIS&theme=tokyonight&hide_border=true)
+
+## 🏆 GitHub Trophies
+
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Vijay-CIS&theme=tokyonight&no-frame=true&margin-w=10)
+
+## 📈 Contribution Activity
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Vijay-CIS&theme=tokyo-night&hide_border=true)
 
 
 
@@ -80,10 +99,6 @@
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 
----
-![Profile Summary Card](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Vijay-CIS)
-![Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=Vijay-CIS)
-![Trophy Stats](https://github-profile-trophy.vercel.app/?username=Vijay-CIS)
 ---
 #### Social
 ![Github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white) ![Instagram](	https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white) ![Linkedin](	https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white) ![Twitter](	https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)
